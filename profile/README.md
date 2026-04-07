@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐸 StoryNestly
+# 🐊 StoryNestly
 
 **AI-Powered Interactive Storytelling Platform for Kids**
 
